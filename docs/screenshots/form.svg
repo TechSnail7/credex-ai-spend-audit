@@ -1,0 +1,30 @@
+<svg width="1280" height="760" viewBox="0 0 1280 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="760" fill="#f5f7f4"/>
+  <rect x="54" y="48" width="1172" height="664" rx="8" fill="#ffffff" stroke="#d8e0dc"/>
+  <text x="94" y="98" font-family="Arial" font-size="15" font-weight="700" fill="#0d7d86">AI SPEND AUDIT</text>
+  <text x="94" y="158" font-family="Arial" font-size="58" font-weight="800" fill="#14211b">Find the waste in your AI stack.</text>
+  <rect x="94" y="210" width="180" height="58" rx="8" fill="#fbfcfb" stroke="#cbd6d1"/>
+  <text x="112" y="244" font-family="Arial" font-size="20" fill="#14211b">18</text>
+  <rect x="292" y="210" width="290" height="58" rx="8" fill="#fbfcfb" stroke="#cbd6d1"/>
+  <text x="310" y="244" font-family="Arial" font-size="20" fill="#14211b">Coding</text>
+  <rect x="94" y="304" width="760" height="74" rx="8" fill="#f8faf8" stroke="#d8e0dc"/>
+  <text x="116" y="348" font-family="Arial" font-size="19" fill="#14211b">Cursor</text>
+  <text x="296" y="348" font-family="Arial" font-size="19" fill="#14211b">Business</text>
+  <text x="502" y="348" font-family="Arial" font-size="19" fill="#14211b">$2,200/mo</text>
+  <text x="706" y="348" font-family="Arial" font-size="19" fill="#14211b">18 seats</text>
+  <rect x="94" y="394" width="760" height="74" rx="8" fill="#f8faf8" stroke="#d8e0dc"/>
+  <text x="116" y="438" font-family="Arial" font-size="19" fill="#14211b">GitHub Copilot</text>
+  <text x="296" y="438" font-family="Arial" font-size="19" fill="#14211b">Business</text>
+  <text x="502" y="438" font-family="Arial" font-size="19" fill="#14211b">$342/mo</text>
+  <text x="706" y="438" font-family="Arial" font-size="19" fill="#14211b">18 seats</text>
+  <rect x="94" y="510" width="150" height="48" rx="8" fill="#1d5fd1"/>
+  <text x="126" y="541" font-family="Arial" font-size="18" font-weight="700" fill="#ffffff">Add tool</text>
+  <rect x="668" y="510" width="186" height="48" rx="8" fill="#0f7a4a"/>
+  <text x="716" y="541" font-family="Arial" font-size="18" font-weight="700" fill="#ffffff">Run audit</text>
+  <rect x="890" y="210" width="270" height="348" rx="8" fill="#eef4f6" stroke="#d8e0dc"/>
+  <text x="924" y="260" font-family="Arial" font-size="14" font-weight="700" fill="#0d7d86">LIVE STACK TOTAL</text>
+  <text x="924" y="332" font-family="Arial" font-size="54" font-weight="800" fill="#14211b">$2,542/mo</text>
+  <rect x="930" y="420" width="38" height="94" rx="6" fill="#1d5fd1"/>
+  <rect x="990" y="456" width="38" height="58" rx="6" fill="#0d7d86"/>
+  <rect x="1050" y="386" width="38" height="128" rx="6" fill="#0f7a4a"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg width="1280" height="760" viewBox="0 0 1280 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="760" fill="#eef4f6"/>
+  <text x="70" y="100" font-family="Arial" font-size="15" font-weight="700" fill="#0d7d86">PUBLIC AI SPEND REPORT</text>
+  <text x="70" y="178" font-family="Arial" font-size="68" font-weight="800" fill="#14211b">$1,780 saved monthly.</text>
+  <text x="70" y="238" font-family="Arial" font-size="24" fill="#5c6a64">This audit found material plan waste and overlapping coding assistant spend.</text>
+  <rect x="770" y="82" width="420" height="290" rx="8" fill="#ffffff" stroke="#d8e0dc"/>
+  <text x="808" y="142" font-family="Arial" font-size="16" fill="#5c6a64">MONTHLY SAVINGS</text>
+  <text x="808" y="194" font-family="Arial" font-size="46" font-weight="800" fill="#0f7a4a">$1,780</text>
+  <text x="808" y="262" font-family="Arial" font-size="16" fill="#5c6a64">ANNUAL SAVINGS</text>
+  <text x="808" y="314" font-family="Arial" font-size="46" font-weight="800" fill="#1d5fd1">$21,360</text>
+  <rect x="70" y="430" width="610" height="92" rx="8" fill="#ffffff" stroke="#d8e0dc"/>
+  <rect x="70" y="430" width="6" height="92" fill="#0f7a4a"/>
+  <text x="98" y="466" font-family="Arial" font-size="23" font-weight="800" fill="#14211b">Cursor</text>
+  <text x="98" y="496" font-family="Arial" font-size="17" fill="#5c6a64">Enterprise -&gt; Business</text>
+  <text x="560" y="486" font-family="Arial" font-size="26" font-weight="800" fill="#0f7a4a">$1,480/mo</text>
+  <rect x="70" y="542" width="610" height="92" rx="8" fill="#ffffff" stroke="#d8e0dc"/>
+  <rect x="70" y="542" width="6" height="92" fill="#b76509"/>
+  <text x="98" y="578" font-family="Arial" font-size="23" font-weight="800" fill="#14211b">v0</text>
+  <text x="98" y="608" font-family="Arial" font-size="17" fill="#5c6a64">Team -&gt; Remove overlapping seats</text>
+  <text x="570" y="598" font-family="Arial" font-size="26" font-weight="800" fill="#0f7a4a">$300/mo</text>
+</svg>
